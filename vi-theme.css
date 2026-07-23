@@ -1,0 +1,60 @@
+/*
+ * 湘江研究院 VI - 数字端基础令牌
+ * 来源：VI PDF 中明确列出的 RGB 值；HEX 为等值换算。
+ * 注意：本文件不包含 Logo。正式 Logo 必须使用官方 SVG/AI/PNG 资产。
+ */
+
+:root {
+  /* 核心色 */
+  --vi-xiangjiang-blue: #2c9fc8;
+  --vi-yuelu-gray: #666464;
+  --vi-common-blue: #0068b7;
+  --vi-common-red: #e60012;
+
+  /* 主辅助色 */
+  --vi-vision-blue: #171c61;
+  --vi-progress-blue: #37bef0;
+  --vi-harmony-green: #00a29a;
+  --vi-eco-yellow: #fcc92c;
+  --vi-quality-gray: #b8b5b4;
+
+  /* 次辅助色 */
+  --vi-blue-deep: #172a88;
+  --vi-blue-pale: #96afdb;
+  --vi-blue-medium: #036eb8;
+  --vi-blue-bright: #00a0e9;
+  --vi-green-deep: #168b37;
+  --vi-green-bright: #9dc815;
+  --vi-orange-red: #ea5504;
+  --vi-orange: #ea9700;
+  --vi-gray-medium: #898989;
+  --vi-gray-deep: #4c4948;
+
+  /* 特殊色：仅限特殊场景 */
+  --vi-gold: #c6a96f;
+  --vi-silver: #b5b5b6;
+
+  /* 推荐数字端语义映射 */
+  --vi-color-brand: var(--vi-xiangjiang-blue);
+  --vi-color-heading: var(--vi-vision-blue);
+  --vi-color-text: var(--vi-gray-deep);
+  --vi-color-text-muted: var(--vi-yuelu-gray);
+  --vi-color-action: var(--vi-common-blue);
+  --vi-color-danger: var(--vi-common-red);
+  --vi-color-success: var(--vi-harmony-green);
+  --vi-color-warning: var(--vi-eco-yellow);
+  --vi-color-border: #d9e1e5;
+  --vi-color-surface: #ffffff;
+  --vi-color-surface-soft: #f4f8fa;
+
+  --vi-font-sans: "Microsoft YaHei", "Noto Sans SC", "Source Han Sans SC",
+    "PingFang SC", Arial, sans-serif;
+
+  /* 安全区相对量。X = 图形标志高度。 */
+  --vi-logo-clearspace: 0.2;
+  --vi-lockup-clearspace: 0.5;
+
+  /* 网页保守映射；手册原值为印刷高度 8 mm。 */
+  --vi-logo-min-height-screen: 32px;
+}
+

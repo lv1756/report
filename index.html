@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="《2025年湖南省属国有上市公司发展报告》数据可视化专题网页。">
+  <meta name="theme-color" content="#171c61">
+  <title>2025年湖南省属国有上市公司发展报告</title>
+  <link rel="stylesheet" href="./vi-theme.css?v=20260722.6">
+  <link rel="stylesheet" href="./style.css?v=20260722.6">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至正文</a>
+  <div class="reading-progress" aria-hidden="true"><span id="readingProgress"></span></div>
+
+  <header class="mobile-header">
+    <a class="mobile-brand" href="#overview" aria-label="湘江研究院">
+      <img src="./assets/vi/hxri-lockup-horizontal-color.png?v=20260722.6" alt="湘江研究院">
+    </a>
+    <button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="sidebar">目录</button>
+  </header>
+
+  <aside class="sidebar" id="sidebar" aria-label="章节导航">
+    <div class="side-brand">
+      <a class="side-logo" href="#overview" aria-label="湘江研究院">
+        <img src="./assets/vi/hxri-lockup-horizontal-color.png?v=20260722.6" alt="湘江研究院">
+      </a>
+      <div class="side-report">
+        <span>研究成果 · 2025</span>
+        <strong>湖南省属国有上市公司发展报告</strong>
+      </div>
+    </div>
+    <nav class="section-nav" id="sectionNav">
+      <a href="#overview"><span>01</span>发展总览</a>
+      <a href="#companies"><span>02</span>企业基本情况</a>
+      <a href="#balance"><span>03</span>资产负债</a>
+      <a href="#performance"><span>04</span>经营业绩</a>
+      <a href="#market"><span>05</span>市场表现</a>
+      <a href="#capital"><span>06</span>资本运作</a>
+      <a href="#innovation"><span>07</span>科技创新</a>
+      <a href="#overseas"><span>08</span>海外拓展</a>
+      <a href="#esg"><span>09</span>ESG与社会贡献</a>
+      <a href="#regional"><span>10</span>中部六省对比</a>
+      <a href="#industry"><span>11</span>行业对标</a>
+      <a href="#recommendations"><span>12</span>高质量发展建议</a>
+    </nav>
+    <div class="side-meta">
+      <span>报告落款</span>
+      <strong>2026年6月</strong>
+    </div>
+  </aside>
+
+  <div class="sidebar-backdrop" id="sidebarBackdrop" hidden></div>
+
+  <main id="main-content">
+    <section class="hero section-anchor" id="overview" aria-labelledby="heroTitle">
+      <div class="hero-inner">
+        <p class="eyebrow">研究报告成果展示 · 辅助阅读</p>
+        <h1 id="heroTitle">湖南省属国有上市公司发展报告</h1>
+        <p class="hero-year">2025</p>
+        <p class="hero-lead">以“十四五”时期发展表现为主线，观察企业经营、资本市场、创新能力与区域行业坐标。</p>
+
+        <dl class="report-meta">
+          <div><dt>报告年度</dt><dd>2025</dd></div>
+          <div><dt>数据时期</dt><dd>主要为2021—2025年<br>部分以2020年为基期</dd></div>
+          <div><dt>报告落款</dt><dd>2026年6月</dd></div>
+        </dl>
+
+        <div class="hero-kpis" id="heroKpis" aria-label="核心指标"></div>
+      </div>
+    </section>
+
+    <section class="report-intro content-band">
+      <div class="section-inner intro-grid">
+        <div>
+          <p class="section-kicker">报告判断</p>
+          <h2>规模扩张与结构短板并存</h2>
+        </div>
+        <p class="intro-copy">“十四五”期间，湖南省属国有上市公司资产、研发与境外业务取得进展，但营收和盈利承压，市值体量与产业结构仍是高质量发展的关键约束。</p>
+      </div>
+      <div class="section-inner signal-grid">
+        <div class="signal-column signal-positive">
+          <h3>相对优势</h3>
+          <ul id="strengthList"></ul>
+        </div>
+        <div class="signal-column signal-pressure">
+          <h3>主要压力</h3>
+          <ul id="pressureList"></ul>
+        </div>
+      </div>
+      <p class="section-inner source-note" id="overviewSource"></p>
+    </section>
+
+    <section class="content-section section-anchor" id="companies">
+      <div class="section-inner">
+        <header class="section-heading">
+          <div><p class="section-index">02 / 企业基本情况</p><h2>21家企业构成省属上市平台矩阵</h2></div>
+          <p>主板企业占多数，传统制造业是主体；监管关系与行业分布可在下表筛选查看。</p>
+        </header>
+
+        <div class="chart-and-note">
+          <figure class="figure-block">
+            <div class="chart chart-medium" id="companyDistributionChart" role="img" aria-label="上市板块和监管部门分布"></div>
+            <figcaption>
+              <strong>企业结构分布</strong>
+              <span>指标：企业数量｜时间：2025年｜单位：家</span>
+              <span>来源：表1-1、正文基本情况，报告第4—6页</span>
+            </figcaption>
+          </figure>
+          <aside class="reading-note">
+            <span class="note-label">结构观察</span>
+            <p>18家企业位于沪深主板，2家位于科创板，1家位于创业板。省国资委监管企业17家，省文资委3家，省财政厅1家。</p>
+            <p>制造业企业超过半数，新质生产力赛道布局仍显不足。</p>
+          </aside>
+        </div>
+
+        <div class="data-toolbar" aria-label="企业筛选">
+          <label>监管部门<select id="companyRegulatorFilter"><option value="">全部</option></select></label>
+          <label>所属行业<select id="companyIndustryFilter"><option value="">全部</option></select></label>
+          <label class="search-field">检索企业<input id="companySearch" type="search" placeholder="输入企业名称"></label>
+          <span class="result-count" id="companyResultCount"></span>
+        </div>
+        <div class="table-scroll">
+          <table class="data-table" id="companyTable">
+            <thead><tr><th>公司名称</th><th>实控大股东</th><th>监管部门</th><th>所属行业</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+
+        <details class="appendix-disclosure">
+          <summary>查看附表1-1：21家企业2025年主要指标</summary>
+          <div class="table-scroll appendix-table-wrap">
+            <table class="data-table data-table--dense" id="appendixTable"></table>
+          </div>
+          <p class="source-note">来源：附表1-1，报告第68—70页。表格可横向滚动查看全部指标。</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="content-section content-section--muted section-anchor" id="balance">
+      <div class="section-inner">
+        <header class="section-heading">
+          <div><p class="section-index">03 / 资产负债</p><h2>资产扩张延续，负债增速保持低于资产增速</h2></div>
+          <p>2025年末总资产5046.55亿元，总负债2603.15亿元，平均资产负债率51.58%。</p>
+        </header>
+        <div class="segmented-control" id="balanceTabs" aria-label="资产负债指标切换">
+          <button type="button" class="is-active" data-series="assets">总资产</button>
+          <button type="button" data-series="liabilities">总负债</button>
+        </div>
+        <figure class="figure-block figure-block--wide">
+          <div class="chart chart-large" id="balanceChart" role="img" aria-label="2021至2025年总资产或总负债及同比增速"></div>
+          <figcaption id="balanceCaption"></figcaption>
+        </figure>
+        <div class="metric-statements">
+          <p><strong>36.11%</strong><span>2025年总资产较2020年末增长</span></p>
+          <p><strong>25.31%</strong><span>2025年总负债较2020年末增长</span></p>
+          <p><strong>19.28个百分点</strong><span>资产负债率低于全省上市公司平均水平</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section section-anchor" id="performance">
+      <div class="section-inner">
+        <header class="section-heading">
+          <div><p class="section-index">04 / 经营业绩</p><h2>营收触底回升，利润修复仍受结构集中制约</h2></div>
+          <p>2025年营业总收入与利润均较上年回升，但头部企业集中度高、盈利来源单一。</p>
+        </header>
+        <div class="segmented-control" id="performanceTabs" aria-label="经营业绩指标切换">
+          <button type="button" class="is-active" data-series="revenue">营业总收入</button>
+          <button type="button" data-series="totalProfit">利润总额</button>
+          <button type="button" data-series="netProfit">净利润</button>
+        </div>
+        <div class="chart-pair">
+          <figure class="figure-block">
+            <div class="chart chart-large" id="performanceChart" role="img" aria-label="2021至2025年经营业绩趋势"></div>
+            <figcaption id="performanceCaption"></figcaption>
+          </figure>
+          <figure class="figure-block">
+            <div class="chart chart-large" id="performanceStructureChart" role="img" aria-label="2025年营业收入结构"></div>
+            <figcaption id="performanceStructureCaption"></figcaption>
+          </figure>
+        </div>
+        <blockquote class="finding-quote">2025年营业总收入前三家公司贡献近四分之三；利润总额前四家公司占比达到86.51%。</blockquote>
+      </div>
+    </section>
+
+    <section class="content-section content-section--ink section-anchor" id="market">
+      <div class="section-inner">
+        <header class="section-heading">
+          <div><p class="section-index">05 / 市场表现</p><h2>总市值呈“U”形反弹，高市值企业仍不足</h2></div>
+          <p>2025年总市值恢复至前期高点之上，但低估值企业占比较大，股息回报结构分化明显。</p>
+        </header>
+        <div class="chart-pair">
+          <figure class="figure-block figure-block--dark">
+            <div class="chart chart-large" id="marketCapChart" role="img" aria-label="2021至2025年总市值及同比增速"></div>
+            <figcaption></figcaption>
+          </figure>
+          <figure class="figure-block figure-block--dark">
+            <div class="chart chart-large" id="marketStructureChart" role="img" aria-label="2025年市净率结构与2021至2025年平均股息率"></div>
+            <figcaption></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section section-anchor" id="capital">
+      <div class="section-inner">
+        <header class="section-heading">
+          <div><p class="section-index">06 / 资本运作</p><h2>定增服务产业升级，并购重组聚焦内部资源整合</h2></div>
+          <p>“十四五”期间定向增发与再融资政策周期高度吻合，并购交易体现资源向上市平台集中。</p>
+        </header>
+        <div class="capital-layout">
+          <figure class="figure-block">
+            <div class="chart chart-large" id="capitalChart" role="img" aria-label="2021至2025年定向增发实际募资"></div>
+            <figcaption></figcaption>
+          </figure>
+          <div class="capital-facts" id="capitalFacts"></div>
+        </div>
+        <p class="chapter-conclusion" id="capitalConclusion"></p>
+      </div>
+    </section>
+
+    <section class="content-section content-section--muted section-anchor" id="innovation">
+      <div class="section-inner">
+        <header class="section-heading">
+          <div><p class="section-index">07 / 科技创新</p><h2>创新人才与专利增长，研发投入高位回落</h2></div>
+          <p>2025年研发投入107.56亿元，投入强度3.53%；有效发明专利11940件。</p>
+        </header>
+        <div class="segmented-control" id="innovationTabs" aria-label="科技创新指标切换">
+          <button type="button" class="is-active" data-series="rdSpend">研发投入</button>
+          <button type="button" data-series="rdPeople">研发人员</button>
+          <button type="button" data-series="patents">有效发明专利</button>
+        </div>
+        <div class="chart-pair">
+          <figure class="figure-block">
+            <div class="chart chart-large" id="innovationChart" role="img" aria-label="2021至2025年科技创新指标趋势"></div>
+            <figcaption id="innovationCaption"></figcaption>
+          </figure>
+          <figure class="figure-block">
+            <div class="chart chart-large" id="rdStructureChart" role="img" aria-label="2025年研发投入结构"></div>
+            <figcaption></figcaption>
+          </figure>
+        </div>
+        <p class="data-caveat">报告指出，华菱钢铁和中联重科研发投入多年占全部研发投入七成以上，集中度较高使总体变化对单一企业更为敏感。</p>
+      </div>
+    </section>
+
+    <section class="content-section content-section--accent section-anchor" id="overseas">
+      <div class="section-inner">
+        <header class="section-heading">
+          <div><p class="section-index">08 / 海外拓展</p><h2>境外收入规模与占比连续提升</h2></div>
+          <p>2025年境外业务收入433.65亿元，占营业总收入14.23%，但收入高度集中于少数企业。</p>
+        </header>
+        <figure class="figure-block figure-block--wide figure-block--accent">
+          <div class="chart chart-large" id="overseasChart" role="img" aria-label="2021至2025年境外业务收入及占比"></div>
+          <figcaption></figcaption>
+        </figure>
+        <p class="chapter-conclusion">中联重科与华菱钢铁两家企业的海外营收占21家企业海外营收的93.55%。</p>
+      </div>
+    </section>
+
+    <section class="content-section section-anchor" id="esg">
+      <div class="section-inner">
+        <header class="section-heading">
+          <div><p class="section-index">09 / ESG与社会贡献</p><h2>ESG表现持续走弱，税收与捐赠走势分化</h2></div>
+          <p>ESG平均评分自2022年峰值连续三年回落，整体水平偏低且企业表现分化；“十四五”期间税收贡献总体下降、2025年有所回升，对外捐赠则在2022年下降后连续增长。</p>
+        </header>
+        <div class="chart-pair">
+          <figure class="figure-block">
+            <div class="chart chart-large" id="esgChart" role="img" aria-label="2021至2025年Wind ESG评分均值"></div>
+            <figcaption></figcaption>
+          </figure>
+          <figure class="figure-block">
+            <div class="chart chart-large" id="socialChart" role="img" aria-label="2021至2025年税收贡献与对外捐赠"></div>
+            <figcaption></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section content-section--regional section-anchor" id="regional">
+      <div class="section-inner">
+        <header class="section-heading">
+          <div><p class="section-index">10 / 中部六省对比</p><h2>经营规模居中，财务与研发指标更具优势</h2></div>
+          <p>湖南总资产、总营收、总利润与总市值均位列中部六省第3；研发投入强度与研发人员占比位列第1。</p>
+        </header>
+        <div class="compare-toolbar">
+          <label>比较指标<select id="regionalMetricSelect"></select></label>
+          <p id="regionalReading"></p>
+        </div>
+        <figure class="figure-block figure-block--wide">
+          <div class="chart chart-xlarge" id="regionalChart" role="img" aria-label="中部六省指标对比"></div>
+          <figcaption id="regionalCaption"></figcaption>
+        </figure>
+        <div class="table-scroll">
+          <table class="data-table" id="regionalTable"></table>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section section-anchor" id="industry">
+      <div class="section-inner">
+        <header class="section-heading">
+          <div><p class="section-index">11 / 行业对标</p><h2>15个行业坐标下的省属企业竞争力</h2></div>
+          <p>以行业一流企业和行业平均值为参照，比较市值、经营、盈利、现金、负债、研发、人效与海外拓展九项指标。</p>
+        </header>
+        <div class="industry-toolbar">
+          <label>选择行业<select id="industrySelect"></select></label>
+          <label>查看指标<select id="industryMetricSelect"></select></label>
+        </div>
+        <div class="industry-summary">
+          <p class="section-kicker">报告结论</p>
+          <h3 id="industryTitle"></h3>
+          <p id="industrySummary"></p>
+        </div>
+        <figure class="figure-block figure-block--wide">
+          <div class="chart chart-large" id="industryChart" role="img" aria-label="行业企业指标对标"></div>
+          <figcaption id="industryCaption"></figcaption>
+        </figure>
+        <div class="table-scroll">
+          <table class="data-table" id="industryTable"></table>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section content-section--recommendations section-anchor" id="recommendations">
+      <div class="section-inner">
+        <header class="section-heading">
+          <div><p class="section-index">12 / 高质量发展建议</p><h2>从产业、经营、资本、开放、ESG与机制协同发力</h2></div>
+          <p>报告提出六个方向，形成从产业重构到治理改革的系统性行动框架。</p>
+        </header>
+        <div class="recommendation-list" id="recommendationList"></div>
+      </div>
+    </section>
+
+    <section class="methodology">
+      <div class="section-inner methodology-inner">
+        <div><p class="section-kicker">口径说明</p><h2>关于报告与网页</h2></div>
+        <div>
+          <p id="methodText"></p>
+          <p>网页图表数据均由报告正文、图1-1至图1-20、表1-1、表2-1至表2-10、表3-1至表3-15及附表1-1提取。仅有文字结论的内容采用结论卡片和正文信息图呈现。</p>
+          <p>附表逐公司数据按报告保留位数加总后，与正文汇总值存在0.01—0.02亿元的舍入差异。趋势图沿用报告汇总图值，企业明细沿用附表原值，不对原始口径作人为调整。</p>
+          <p>本网页定位为研究报告成果展示与辅助阅读，报告年度、数据时期与落款时间分别标示，不代表实时数据。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-logo" href="#overview" aria-label="湘江研究院，返回开篇">
+      <img src="./assets/vi/hxri-lockup-horizontal-color.png?v=20260722.6" alt="湘江研究院">
+    </a>
+    <div class="footer-report">
+      <strong>湖南省属国有上市公司发展报告（2025）</strong>
+      <span>湖南湘江研究院有限责任公司 · 2026年6月</span>
+    </div>
+    <a class="footer-return" href="#overview">返回开篇</a>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="返回顶部" title="返回顶部">↑</button>
+  <noscript><p class="noscript">请启用JavaScript以查看交互图表和筛选功能。</p></noscript>
+
+  <script src="./echarts.min.js?v=20260722.6"></script>
+  <script src="./data.js?v=20260722.6"></script>
+  <script src="./app.js?v=20260722.6"></script>
+</body>
+</html>
